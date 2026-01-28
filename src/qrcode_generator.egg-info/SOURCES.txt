@@ -1,0 +1,9 @@
+pyproject.toml
+src/qr/__init__.py
+src/qr/main.py
+src/qrcode_generator.egg-info/PKG-INFO
+src/qrcode_generator.egg-info/SOURCES.txt
+src/qrcode_generator.egg-info/dependency_links.txt
+src/qrcode_generator.egg-info/entry_points.txt
+src/qrcode_generator.egg-info/requires.txt
+src/qrcode_generator.egg-info/top_level.txt

@@ -1,0 +1,13 @@
+[project]
+name = "qrcode-generator"
+version = "0.1.0"
+dependencies = [
+    "qrcode",
+    "pillow",
+]
+
+[project.scripts]
+qr-gen = "qr.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
